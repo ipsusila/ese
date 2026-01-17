@@ -1,0 +1,11 @@
+// Return value testing
+func noReturn() {
+	println("=== Test No-Return Value ===")
+	x = 10
+	y = 11
+	z = x*x + 2*x*y + 4
+	printf("X>%d, Y>%d, Z>%d\n", x, y, x)
+	
+	return
+}
+noReturn()

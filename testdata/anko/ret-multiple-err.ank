@@ -1,0 +1,9 @@
+// Test multiple return value with error
+func retMultipleErr() {
+	println("=== Test Multiple-Return Value with Error ===")
+	x = 2
+	y = 3
+
+	return x, y, errorf("This is error")
+}
+retMultipleErr()

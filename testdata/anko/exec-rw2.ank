@@ -1,0 +1,15 @@
+func combineFirst() {
+	return toString(A) + "|" + B
+}
+
+A = 200
+func combineNext() {
+	return toString(A) + ">" + B
+}
+
+func main() {
+	sleep(2.5)
+	return combineFirst(), combineNext()
+}
+
+main()

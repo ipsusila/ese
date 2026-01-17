@@ -1,0 +1,13 @@
+// Return single value
+func retSingle() {
+	println("=== Test Single-Return Value ===")
+	x = 2
+	y = 3
+
+	m = map[string]interface{}
+	m2 = map[string]int{}
+	m3 = map[string]int16{}
+
+	return x + y*y
+}
+retSingle()

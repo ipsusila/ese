@@ -1,0 +1,2 @@
+var fmt = import("fmt")
+fmt.Println("Hello world! (Package `fmt`)")

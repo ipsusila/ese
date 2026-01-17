@@ -1,0 +1,7 @@
+var fmt = import("fmt")
+
+// variables
+A = 10
+B = fmt.Sprintf("I'm in global, A=%d", A)
+
+fmt.Println("I'm in first script")

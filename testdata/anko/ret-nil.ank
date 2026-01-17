@@ -1,0 +1,6 @@
+// Return Nil value
+func retNil() {
+	println("=== Test Nil-Return Value ===")
+	return nil
+}
+retNil()

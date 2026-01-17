@@ -1,0 +1,9 @@
+// Test multiple return value
+func retMultiple() {
+	println("=== Test Multiple-Return Value ===")
+	x = 2
+	y = 3
+
+	return x, y, x + y*y
+}
+retMultiple()

@@ -1,0 +1,5 @@
+func combined() {
+	sleep(2)
+	return toString(A) + ":" + B
+}
+combined()

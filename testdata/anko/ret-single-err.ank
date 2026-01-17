@@ -1,0 +1,6 @@
+// Return single value error
+func retSingleErr() {
+	println("=== Test Error Single-Return Value ===")
+	return errorf("This is error")
+}
+retSingleErr()

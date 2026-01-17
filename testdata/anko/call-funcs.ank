@@ -1,0 +1,32 @@
+// Testing call funcs
+func func0() {
+	println("call function without arg")
+}
+
+func func1(arg) {
+	println("call function with 1 arg:", arg)
+}
+
+func func1var(args...) {
+	print("call fuction with 1 var-arg:")
+	println(args...)
+}
+
+func func2(arg1, arg2) {
+	println("call function with 2 arg, arg1:", arg1, ", arg2:", arg2)
+	return "func2", arg1, arg2
+}
+
+func func2var(arg1, arg2...) {
+	print("call function with 2 var-arg, arg1:", arg1, ", arg2:")
+	println(arg2...)
+
+	return "2var"
+}
+
+func a1(x) {
+	println("same ass arg:", x)
+	rv = make(uint16)
+
+	return rv, error("Script error")
+}
